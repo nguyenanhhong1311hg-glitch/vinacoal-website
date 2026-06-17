@@ -1,0 +1,6 @@
+{
+  "name": "VINACOAL",
+  "description": "Premium Vietnamese charcoal exporter serving global markets with high-quality, reliable, and sustainable charcoal products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
